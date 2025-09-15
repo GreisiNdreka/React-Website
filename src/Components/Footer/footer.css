@@ -1,0 +1,39 @@
+.footer{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1px;
+    font-family: Outfit;
+}
+
+.item{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+}
+
+div a{
+    text-transform: capitalize;
+}
+
+p{
+    color: white;
+    }
+.item_5{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+input{
+    padding: 20px;
+    border-radius: 100px;
+    border-color: transparent;
+    background-color: #1d1854;
+    color: white;
+}
+button{
+    padding: 20px 30px;
+    margin: 0px 0px 0px -50px;
+    border-radius: 100px;
+    border-color: transparent;
+    background-color: #8f8fdb;
+    color: white;
+}
